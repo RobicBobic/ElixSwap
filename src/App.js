@@ -385,7 +385,7 @@ export default function App() {
       {/* ── MAIN ── */}
       <main className="main">
         <div className="ca-pill">
-          <span className="ca-label">CA:</span>
+          <span className="ca-label">CA:85ZmCjJvWMJAJSSwd5fWHTBM4HNqAjQPttEshDzJpump</span>
 
           <button className="ca-copy" onClick={() => navigator.clipboard.writeText("paste your contract address here")}>
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
